@@ -3,9 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://bycomplex.dev"><img src="cards/factionfall.svg" width="32%" alt="FactionFall, in progress"></a>
-  <a href="https://bycomplex.dev"><img src="cards/unannounced.svg" width="32%" alt="Two unannounced projects, a Python CLI and a Go app"></a>
-  <a href="https://github.com/ISO-2526/ESIMedia_FE"><img src="cards/esimedia.svg" width="32%" alt="ESIMEDIA, video on demand platform"></a>
+  <a href="https://bycomplex.dev"><img src="cards/falcon.svg" width="49%" alt="Project Falcon, a web game in progress"></a>
+  <a href="https://bycomplex.dev"><img src="cards/helios.svg" width="49%" alt="Project Helios, a Python CLI in progress"></a>
+  <a href="https://bycomplex.dev"><img src="cards/gold.svg" width="49%" alt="Project Gold, a Go app in progress"></a>
+  <a href="https://github.com/ISO-2526/ESIMedia_FE"><img src="cards/esimedia.svg" width="49%" alt="ESIMEDIA, video on demand platform"></a>
 </p>
 
 <p align="center">
