@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://bycomplex.dev"><img src="cards/falcon.svg" width="49%" alt="Project Falcon, a web game in progress"></a>
   <a href="https://bycomplex.dev"><img src="cards/helios.svg" width="49%" alt="Project Helios, a Python CLI in progress"></a>
-  <a href="https://bycomplex.dev"><img src="cards/gold.svg" width="49%" alt="Project Gold, a Go app in progress"></a>
+  <a href="https://bycomplex.dev"><img src="cards/gold.svg?v=2" width="49%" alt="Project Gold, a Go app in progress"></a>
   <a href="https://github.com/ISO-2526/ESIMedia_FE"><img src="cards/esimedia.svg" width="49%" alt="ESIMEDIA, video on demand platform"></a>
 </p>
 
